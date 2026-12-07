@@ -84,7 +84,7 @@ console.log(rabbit.eats);
 
 // Quiz 3 -----------------------
 
-// Please try to understand 
+// Please try to understand this as a homework.
 
 function Animal() {}
 function Dog() {}
