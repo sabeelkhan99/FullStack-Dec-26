@@ -1,0 +1,4 @@
+1. Write polyfills for
+    i. array's indexOf method
+    ii. arrays map, filter and reduce
+    iii. string's contact method 
