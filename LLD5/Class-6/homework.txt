@@ -1,0 +1,1 @@
+1. write a deepfreeze to truly freeze the object
