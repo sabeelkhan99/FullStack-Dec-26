@@ -1,0 +1,55 @@
+
+{
+  "compilerOptions": {
+    // JavaScript version to compile into
+    "target": "ES2022",
+
+    // Use Node.js native module system rules (ESM/CommonJS)
+    "module": "NodeNext",
+
+    // How TypeScript resolves imported modules
+    "moduleResolution": "NodeNext",
+
+    // Root directory containing TypeScript source files
+    "rootDir": "./src",
+
+    // Directory where compiled JavaScript files are generated
+    "outDir": "./dist",
+
+    // Enables strict type-checking rules
+    "strict": true,
+
+    // Improves compatibility between CommonJS and ES Modules
+    "esModuleInterop": true,
+
+    // Ensures consistent casing in file import paths
+    "forceConsistentCasingInFileNames": true,
+
+    // Skips type-checking of declaration files (.d.ts) from dependencies
+    "skipLibCheck": true,
+
+    // Allows .ts extensions in import paths
+    "allowImportingTsExtensions": true,
+
+    // Rewrites relative .ts imports to .js in compiled output
+    "rewriteRelativeImportExtensions": true,
+
+    // Allows importing JSON files as modules
+    "resolveJsonModule": true,
+
+    // Generates source maps for easier debugging
+    "sourceMap": true,
+
+    // Reports unused local variables
+    // "noUnusedLocals": true,
+
+    // Reports unused function parameters
+    "noUnusedParameters": true
+  },
+
+  // Include all TypeScript files inside src
+  "include": ["src/**/*.ts"],
+
+  // Exclude dependencies and compiled output from file discovery
+  "exclude": ["node_modules", "dist"]
+}
